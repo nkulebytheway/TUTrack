@@ -1,0 +1,20 @@
+# NetBeans
+nbproject/private/
+nbproject/Makefile-*.mk
+
+# Build outputs
+build/
+dist/
+*/build/
+*/dist/
+*/generated-sources/
+
+# Compiled files
+*.class
+
+# DB
+*.db
+*.lck
+
+# Logs
+*.log
